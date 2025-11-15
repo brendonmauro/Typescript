@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+*.js
+*.js.map
+!*.config.js
+.env
+.DS_Store
+*.log
